@@ -1,0 +1,8 @@
+node_modules/
+oracle/vrf-oracle.exe
+.env
+package-lock.json
+artifacts/
+cache/
+typechain-types/
+.claude/
